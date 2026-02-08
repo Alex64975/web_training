@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+.box {
+    width: 150px;;
+    height: 150px;
+    border: 1px black solid;
+}
+.box1 {
+    background-color: red;
+    margin: 10px 40px 20px 30px;
+    padding: 10px;
+}
+.box2 {
+    background-color: blue;
+    margin: 10px 40px 20px 30px;
+}
+button {
+    cursor: pointer;
+}
+a:hover {
+    text-decoration: none;
+    color: red;
+}
+.menu li:nth-child(2) {
+    color: green;
+}
+table tr:nth-child(even) {
+    background-color: #333333;
+    color: white;
+}
+div::before {
+    content: "1";
+}
+div::after {
+    content: "2";
+    color: purple;
+    text-decoration: underline;
+}

@@ -1,0 +1,71 @@
+h1 {
+    color: teal;
+    border: 10px black solid;
+    border-radius: 10px 20px 30px 40px;
+}
+
+.text2 {
+    color: brown;
+    background-color: rgb(0, 136, 255);
+    border: 5px black groove;
+}
+
+.element {
+    color: blue;
+    border: 5px black double;
+    border-top-color: blueviolet;
+}
+
+div[tittle] {
+    color: red;
+}
+
+#tittle {
+    color: green;
+    border: 5px black dashed;
+}
+
+.shrek {
+    background-image: url(../img/shrek.jpg);
+    background-repeat: no-repeat;
+}
+
+.shrek2 {
+    background-image: url(../img/shrek.jpg);
+    background-repeat: no-repeat;
+    height: 500px;
+    width: 500px;
+    border: 3px black solid;
+}
+
+.svetofor div {
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+}
+
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.green {
+    background-color: green;
+}
+
+p {
+    font-family: Arial;
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 100px;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: capitalize;
+}
+
+ul {
+    list-style: none;
+}
